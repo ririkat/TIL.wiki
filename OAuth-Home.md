@@ -45,29 +45,29 @@
 	   4.4.2. Access Token Request                                         <br/>
 	   4.4.3. Access Token Response                                        <br/>
   4.5. Extension Grants                                                    <br/>
-5. Issuing an Access Token .....                                           <br/>
-  5.1. Successful Response .....                                           <br/>
-  5.2. Error Response ..........                                           <br/>
-6. Refreshing an Access Token ..                                           <br/>
+5. Issuing an Access Token                                           <br/>
+  5.1. Successful Response                                           <br/>
+  5.2. Error Response                                           <br/>
+6. Refreshing an Access Token                                            <br/>
 7. Accessing Protected Resources                                           <br/>
-  7.1. Access Token Types ......                                           <br/>
-  7.2. Error Response ..........                                           <br/>
-8. Extensibility ...............                                           <br/>
-  8.1. Defining Access Token Types .............................           <br/>
-  8.2. Defining New Endpoint Parameters ........................           <br/>
-  8.3. Defining New Authorization Grant Types ..................           <br/>
-  8.4. Defining New Authorization Endpoint Response Types ......           <br/>
-  8.5. Defining Additional Error Codes .........................           <br/>
-9. Native Applications ......                                              <br/>
+  7.1. Access Token Types                                          <br/>
+  7.2. Error Response                                           <br/>
+8. Extensibility                                          <br/>
+  8.1. Defining Access Token Types            <br/>
+  8.2. Defining New Endpoint Parameters            <br/>
+  8.3. Defining New Authorization Grant Types            <br/>
+  8.4. Defining New Authorization Endpoint Response Types          <br/>
+  8.5. Defining Additional Error Codes            <br/>
+9. Native Applications                                               <br/>
 10. Security Considerations .                                              <br/>
   10.1. Client Authentication                                              <br/>
   10.2. Client Impersonation                                               <br/>
-  10.3. Access Tokens .......                                              <br/>
-  10.4. Refresh Tokens ......                                              <br/>
+  10.3. Access Tokens                                              <br/>
+  10.4. Refresh Tokens                                               <br/>
   10.5. Authorization Codes .                                              <br/>
-  10.6. Authorization Code Redirection URI Manipulation ........           <br/>
+  10.6. Authorization Code Redirection URI Manipulation          <br/>
   10.7. Resource Owner Password Credentials                                <br/>
-  10.8. Request Confidentiality ............                               <br/>
+  10.8. Request Confidentiality                              <br/>
   10.9. Ensuring Endpoint Authenticity                                     <br/>
   10.10. Credentials-Guessing Attacks .                                    <br/>
   10.11. Phishing Attacks                                                  <br/>
